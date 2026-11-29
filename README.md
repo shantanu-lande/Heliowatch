@@ -225,6 +225,7 @@ python -m pytest tests/unit
 ## Author
 
 **Shantanu Ashok Lande**
+
 GitHub: [@shantanu-lande](https://github.com/shantanu-lande)
 
 Project Repository: [HELIOWATCH](https://github.com/shantanu-lande/Heliowatch)
