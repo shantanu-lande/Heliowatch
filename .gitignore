@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Generated NASA data
+backend/ingestion/data/
+
+# Testing
+.pytest_cache/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+# Additional environment protection
+.env.*
+!.env.example
+
+# AWS credentials
+.aws/
+
+# Pipeline logs
+backend/logs/
+*.log
+
+# Additional Python files
+*.pyo
+*.egg-info/
+.venv/
+ENV/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Test data
+*_TEST_*.json
+# Generated processed data
+backend/data/
